@@ -1,0 +1,307 @@
+#-----------------------------------------------------------
+# Vivado v2023.1 (64-bit)
+# SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+# IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+# SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+# Start of session at: Fri Mar 13 12:32:53 2026
+# Process ID: 12692
+# Current directory: C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.runs/synth_1
+# Command line: vivado.exe -log FIR_Filter_Parallel.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source FIR_Filter_Parallel.tcl
+# Log file: C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.runs/synth_1/FIR_Filter_Parallel.vds
+# Journal file: C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.runs/synth_1\vivado.jou
+# Running On: Daddy_RodrigoLT, OS: Windows, CPU Frequency: 2611 MHz, CPU Physical cores: 10, Host memory: 14554 MB
+#-----------------------------------------------------------
+source FIR_Filter_Parallel.tcl -notrace
+create_project: Time (s): cpu = 00:00:09 ; elapsed = 00:00:15 . Memory (MB): peak = 468.617 ; gain = 161.246
+Command: synth_design -top FIR_Filter_Parallel -part xc7z020clg484-1
+Starting synth_design
+Attempting to get a license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Common 17-349] Got license for feature 'Synthesis' and/or device 'xc7z020'
+INFO: [Synth 8-7079] Multithreading enabled for synth_design using a maximum of 2 processes.
+INFO: [Synth 8-7078] Launching helper process for spawning children vivado processes
+INFO: [Synth 8-7075] Helper process launched with PID 14808
+WARNING: [Synth 8-11145] root scope declaration is not allowed in Verilog 95/2K mode [C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.srcs/sources_1/new/FIR_Filter_Parallel.v:22]
+WARNING: [Synth 8-11145] root scope declaration is not allowed in Verilog 95/2K mode [C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.srcs/sources_1/new/FIR_Filter_Parallel.v:23]
+WARNING: [Synth 8-11145] root scope declaration is not allowed in Verilog 95/2K mode [C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.srcs/sources_1/new/FIR_Filter_Parallel.v:24]
+WARNING: [Synth 8-11145] root scope declaration is not allowed in Verilog 95/2K mode [C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.srcs/sources_1/new/FIR_Filter_Parallel.v:25]
+---------------------------------------------------------------------------------
+Starting Synthesize : Time (s): cpu = 00:00:04 ; elapsed = 00:00:05 . Memory (MB): peak = 910.879 ; gain = 411.055
+---------------------------------------------------------------------------------
+INFO: [Synth 8-6157] synthesizing module 'FIR_Filter_Parallel' [C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.srcs/sources_1/new/FIR_Filter_Parallel.v:27]
+INFO: [Synth 8-6155] done synthesizing module 'FIR_Filter_Parallel' (0#1) [C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.srcs/sources_1/new/FIR_Filter_Parallel.v:27]
+---------------------------------------------------------------------------------
+Finished Synthesize : Time (s): cpu = 00:00:05 ; elapsed = 00:00:06 . Memory (MB): peak = 1002.145 ; gain = 502.320
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Constraint Validation : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1002.145 ; gain = 502.320
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Loading Part and Timing Information
+---------------------------------------------------------------------------------
+Loading part: xc7z020clg484-1
+---------------------------------------------------------------------------------
+Finished Loading Part and Timing Information : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1002.145 ; gain = 502.320
+---------------------------------------------------------------------------------
+INFO: [Device 21-403] Loading part xc7z020clg484-1
+WARNING: [Synth 8-3936] Found unconnected internal register 'delay_reg[0]' and it is trimmed from '86' to '43' bits. [C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.srcs/sources_1/new/FIR_Filter_Parallel.v:59]
+WARNING: [Synth 8-3936] Found unconnected internal register 'delay_reg[1]' and it is trimmed from '86' to '43' bits. [C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.srcs/sources_1/new/FIR_Filter_Parallel.v:59]
+WARNING: [Synth 8-3936] Found unconnected internal register 'delay_reg[2]' and it is trimmed from '86' to '43' bits. [C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.srcs/sources_1/new/FIR_Filter_Parallel.v:59]
+WARNING: [Synth 8-3936] Found unconnected internal register 'delay_reg[3]' and it is trimmed from '86' to '43' bits. [C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.srcs/sources_1/new/FIR_Filter_Parallel.v:59]
+WARNING: [Synth 8-3936] Found unconnected internal register 'delay_reg[4]' and it is trimmed from '86' to '43' bits. [C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.srcs/sources_1/new/FIR_Filter_Parallel.v:59]
+WARNING: [Synth 8-3936] Found unconnected internal register 'delay_reg[5]' and it is trimmed from '86' to '43' bits. [C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.srcs/sources_1/new/FIR_Filter_Parallel.v:59]
+WARNING: [Synth 8-3936] Found unconnected internal register 'delay_reg[6]' and it is trimmed from '86' to '43' bits. [C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.srcs/sources_1/new/FIR_Filter_Parallel.v:59]
+WARNING: [Synth 8-3936] Found unconnected internal register 'delay_reg[7]' and it is trimmed from '86' to '43' bits. [C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.srcs/sources_1/new/FIR_Filter_Parallel.v:59]
+WARNING: [Synth 8-3936] Found unconnected internal register 'delay_reg[8]' and it is trimmed from '86' to '43' bits. [C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.srcs/sources_1/new/FIR_Filter_Parallel.v:59]
+WARNING: [Synth 8-3936] Found unconnected internal register 'delay_reg[9]' and it is trimmed from '86' to '43' bits. [C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.srcs/sources_1/new/FIR_Filter_Parallel.v:59]
+WARNING: [Synth 8-3936] Found unconnected internal register 'delay_reg[10]' and it is trimmed from '86' to '43' bits. [C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.srcs/sources_1/new/FIR_Filter_Parallel.v:59]
+WARNING: [Synth 8-3936] Found unconnected internal register 'delay_reg[11]' and it is trimmed from '86' to '43' bits. [C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.srcs/sources_1/new/FIR_Filter_Parallel.v:59]
+WARNING: [Synth 8-3936] Found unconnected internal register 'delay_reg[12]' and it is trimmed from '86' to '43' bits. [C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.srcs/sources_1/new/FIR_Filter_Parallel.v:59]
+WARNING: [Synth 8-3936] Found unconnected internal register 'delay_reg[13]' and it is trimmed from '86' to '43' bits. [C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.srcs/sources_1/new/FIR_Filter_Parallel.v:59]
+WARNING: [Synth 8-3936] Found unconnected internal register 'delay_reg[14]' and it is trimmed from '86' to '43' bits. [C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.srcs/sources_1/new/FIR_Filter_Parallel.v:59]
+WARNING: [Synth 8-3936] Found unconnected internal register 'delay_reg[15]' and it is trimmed from '86' to '43' bits. [C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.srcs/sources_1/new/FIR_Filter_Parallel.v:59]
+WARNING: [Synth 8-3936] Found unconnected internal register 'delay_reg[16]' and it is trimmed from '86' to '43' bits. [C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.srcs/sources_1/new/FIR_Filter_Parallel.v:59]
+WARNING: [Synth 8-3936] Found unconnected internal register 'delay_reg[17]' and it is trimmed from '86' to '43' bits. [C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.srcs/sources_1/new/FIR_Filter_Parallel.v:59]
+WARNING: [Synth 8-3936] Found unconnected internal register 'delay_reg[18]' and it is trimmed from '86' to '43' bits. [C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.srcs/sources_1/new/FIR_Filter_Parallel.v:59]
+DSP Debug: swapped A/B pins for adder 00000216B4E8B2C0
+DSP Debug: swapped A/B pins for adder 00000216B4E89760
+---------------------------------------------------------------------------------
+Finished RTL Optimization Phase 2 : Time (s): cpu = 00:00:06 ; elapsed = 00:00:07 . Memory (MB): peak = 1002.145 ; gain = 502.320
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start RTL Component Statistics 
+---------------------------------------------------------------------------------
+Detailed RTL Component Info : 
++---Registers : 
+	               86 Bit    Registers := 1     
+	               43 Bit    Registers := 11    
+---------------------------------------------------------------------------------
+Finished RTL Component Statistics 
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Part Resource Summary
+---------------------------------------------------------------------------------
+Part Resources:
+DSPs: 220 (col length:60)
+BRAMs: 280 (col length: RAMB18 60 RAMB36 30)
+---------------------------------------------------------------------------------
+Finished Part Resource Summary
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Cross Boundary and Area Optimization
+---------------------------------------------------------------------------------
+WARNING: [Synth 8-7080] Parallel synthesis criteria is not met
+DSP Debug: swapped A/B pins for adder 00000216B2DEF210
+DSP Debug: swapped A/B pins for adder 00000216AE030E70
+DSP Report: Generating DSP delay_reg[18], operation Mode is: (C:0x0)'+A*(B:0x71).
+DSP Report: register delay_reg[19] is absorbed into DSP delay_reg[18].
+DSP Report: register delay_reg[18] is absorbed into DSP delay_reg[18].
+DSP Report: operator p_1_out is absorbed into DSP delay_reg[18].
+DSP Report: operator p_0_out is absorbed into DSP delay_reg[18].
+DSP Report: Generating DSP delay_reg[16], operation Mode is: C'+A*(B:0x3fe7b).
+DSP Report: register delay_reg[17] is absorbed into DSP delay_reg[16].
+DSP Report: register delay_reg[16] is absorbed into DSP delay_reg[16].
+DSP Report: operator p_1_out is absorbed into DSP delay_reg[16].
+DSP Report: operator p_0_out is absorbed into DSP delay_reg[16].
+DSP Report: Generating DSP delay_reg[14], operation Mode is: C'+A*(B:0x453).
+DSP Report: register delay_reg[15] is absorbed into DSP delay_reg[14].
+DSP Report: register delay_reg[14] is absorbed into DSP delay_reg[14].
+DSP Report: operator p_1_out is absorbed into DSP delay_reg[14].
+DSP Report: operator p_0_out is absorbed into DSP delay_reg[14].
+DSP Report: Generating DSP delay_reg[12], operation Mode is: C'+A*(B:0x3f513).
+DSP Report: register delay_reg[13] is absorbed into DSP delay_reg[12].
+DSP Report: register delay_reg[12] is absorbed into DSP delay_reg[12].
+DSP Report: operator p_1_out is absorbed into DSP delay_reg[12].
+DSP Report: operator p_0_out is absorbed into DSP delay_reg[12].
+DSP Report: Generating DSP delay_reg[10], operation Mode is: C'+A*(B:0x27bc).
+DSP Report: register delay_reg[11] is absorbed into DSP delay_reg[10].
+DSP Report: register delay_reg[10] is absorbed into DSP delay_reg[10].
+DSP Report: operator p_1_out is absorbed into DSP delay_reg[10].
+DSP Report: operator p_0_out is absorbed into DSP delay_reg[10].
+DSP Report: Generating DSP delay_reg[9], operation Mode is: PCIN+A*(B:0x3fe4).
+DSP Report: register delay_reg[9] is absorbed into DSP delay_reg[9].
+DSP Report: operator p_1_out is absorbed into DSP delay_reg[9].
+DSP Report: operator p_0_out is absorbed into DSP delay_reg[9].
+DSP Report: Generating DSP delay_reg[8], operation Mode is: PCIN+A*(B:0x27bc).
+DSP Report: register delay_reg[8] is absorbed into DSP delay_reg[8].
+DSP Report: operator p_1_out is absorbed into DSP delay_reg[8].
+DSP Report: operator p_0_out is absorbed into DSP delay_reg[8].
+DSP Report: Generating DSP delay_reg[6], operation Mode is: C'+A*(B:0x3f513).
+DSP Report: register delay_reg[7] is absorbed into DSP delay_reg[6].
+DSP Report: register delay_reg[6] is absorbed into DSP delay_reg[6].
+DSP Report: operator p_1_out is absorbed into DSP delay_reg[6].
+DSP Report: operator p_0_out is absorbed into DSP delay_reg[6].
+DSP Report: Generating DSP delay_reg[4], operation Mode is: C'+A*(B:0x453).
+DSP Report: register delay_reg[5] is absorbed into DSP delay_reg[4].
+DSP Report: register delay_reg[4] is absorbed into DSP delay_reg[4].
+DSP Report: operator p_1_out is absorbed into DSP delay_reg[4].
+DSP Report: operator p_0_out is absorbed into DSP delay_reg[4].
+DSP Report: Generating DSP delay_reg[2], operation Mode is: C'+A*(B:0x3fe7b).
+DSP Report: register delay_reg[3] is absorbed into DSP delay_reg[2].
+DSP Report: register delay_reg[2] is absorbed into DSP delay_reg[2].
+DSP Report: operator p_1_out is absorbed into DSP delay_reg[2].
+DSP Report: operator p_0_out is absorbed into DSP delay_reg[2].
+DSP Report: Generating DSP delay_reg[0], operation Mode is: C'+A*(B:0x71).
+DSP Report: register delay_reg[1] is absorbed into DSP delay_reg[0].
+DSP Report: register delay_reg[0] is absorbed into DSP delay_reg[0].
+DSP Report: operator p_1_out is absorbed into DSP delay_reg[0].
+DSP Report: operator p_0_out is absorbed into DSP delay_reg[0].
+---------------------------------------------------------------------------------
+Finished Cross Boundary and Area Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:32 . Memory (MB): peak = 1211.055 ; gain = 711.230
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+
+DSP: Preliminary Mapping Report (see note below. The ' indicates corresponding REG is set)
++--------------------+---------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name         | DSP Mapping         | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++--------------------+---------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|FIR_Filter_Parallel | (C:0x0)'+A*(B:0x71) | 19     | 8      | 43     | -      | 43     | 0    | 0    | 1    | -    | -     | 0    | 1    | 
+|FIR_Filter_Parallel | C'+A*(B:0x3fe7b)    | 19     | 10     | 43     | -      | 43     | 0    | 0    | 1    | -    | -     | 0    | 1    | 
+|FIR_Filter_Parallel | C'+A*(B:0x453)      | 19     | 12     | 43     | -      | 43     | 0    | 0    | 1    | -    | -     | 0    | 1    | 
+|FIR_Filter_Parallel | C'+A*(B:0x3f513)    | 19     | 13     | 43     | -      | 43     | 0    | 0    | 1    | -    | -     | 0    | 1    | 
+|FIR_Filter_Parallel | C'+A*(B:0x27bc)     | 19     | 15     | 43     | -      | 43     | 0    | 0    | 1    | -    | -     | 0    | 1    | 
+|FIR_Filter_Parallel | PCIN+A*(B:0x3fe4)   | 19     | 15     | -      | -      | 43     | 0    | 0    | -    | -    | -     | 0    | 1    | 
+|FIR_Filter_Parallel | PCIN+A*(B:0x27bc)   | 19     | 15     | -      | -      | 43     | 0    | 0    | -    | -    | -     | 0    | 1    | 
+|FIR_Filter_Parallel | C'+A*(B:0x3f513)    | 19     | 13     | 43     | -      | 43     | 0    | 0    | 1    | -    | -     | 0    | 1    | 
+|FIR_Filter_Parallel | C'+A*(B:0x453)      | 19     | 12     | 43     | -      | 43     | 0    | 0    | 1    | -    | -     | 0    | 1    | 
+|FIR_Filter_Parallel | C'+A*(B:0x3fe7b)    | 19     | 10     | 43     | -      | 43     | 0    | 0    | 1    | -    | -     | 0    | 1    | 
+|FIR_Filter_Parallel | C'+A*(B:0x71)       | 19     | 8      | 43     | -      | 43     | 0    | 0    | 1    | -    | -     | 0    | 1    | 
++--------------------+---------------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+Note: The table above is a preliminary report that shows the DSPs inferred at the current stage of the synthesis flow. Some DSP may be reimplemented as non DSP primitives later in the synthesis flow. Multiple instantiated DSPs are reported only once.
+---------------------------------------------------------------------------------
+Finished ROM, RAM, DSP, Shift Register and Retiming Reporting
+---------------------------------------------------------------------------------
+No constraint files found.
+---------------------------------------------------------------------------------
+Start Timing Optimization
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Timing Optimization : Time (s): cpu = 00:00:12 ; elapsed = 00:00:32 . Memory (MB): peak = 1211.055 ; gain = 711.230
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Technology Mapping
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Technology Mapping : Time (s): cpu = 00:00:12 ; elapsed = 00:00:32 . Memory (MB): peak = 1211.055 ; gain = 711.230
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Flattening Before IO Insertion
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Final Netlist Cleanup
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished IO Insertion : Time (s): cpu = 00:00:15 ; elapsed = 00:00:35 . Memory (MB): peak = 1211.055 ; gain = 711.230
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Instances
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Instances : Time (s): cpu = 00:00:15 ; elapsed = 00:00:35 . Memory (MB): peak = 1211.055 ; gain = 711.230
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Rebuilding User Hierarchy
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Rebuilding User Hierarchy : Time (s): cpu = 00:00:15 ; elapsed = 00:00:35 . Memory (MB): peak = 1211.055 ; gain = 711.230
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Ports
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Ports : Time (s): cpu = 00:00:15 ; elapsed = 00:00:35 . Memory (MB): peak = 1211.055 ; gain = 711.230
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Handling Custom Attributes
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Handling Custom Attributes : Time (s): cpu = 00:00:15 ; elapsed = 00:00:35 . Memory (MB): peak = 1211.055 ; gain = 711.230
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Renaming Generated Nets
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Finished Renaming Generated Nets : Time (s): cpu = 00:00:15 ; elapsed = 00:00:35 . Memory (MB): peak = 1211.055 ; gain = 711.230
+---------------------------------------------------------------------------------
+---------------------------------------------------------------------------------
+Start Writing Synthesis Report
+---------------------------------------------------------------------------------
+
+DSP Final Report (the ' indicates corresponding REG is set)
++--------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|Module Name         | DSP Mapping | A Size | B Size | C Size | D Size | P Size | AREG | BREG | CREG | DREG | ADREG | MREG | PREG | 
++--------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+|FIR_Filter_Parallel | (C'+A*B)'   | 30     | 7      | 0      | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|FIR_Filter_Parallel | (C'+A*B)'   | 30     | 18     | 48     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|FIR_Filter_Parallel | (C'+A*B)'   | 30     | 11     | 48     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|FIR_Filter_Parallel | (C'+A*B)'   | 30     | 18     | 48     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|FIR_Filter_Parallel | (C'+A*B)'   | 30     | 14     | 48     | -      | 0      | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|FIR_Filter_Parallel | (PCIN+A*B)' | 30     | 14     | -      | -      | 43     | 0    | 0    | -    | -    | -     | 0    | 1    | 
+|FIR_Filter_Parallel | (PCIN+A*B)' | 30     | 14     | -      | -      | 43     | 0    | 0    | -    | -    | -     | 0    | 1    | 
+|FIR_Filter_Parallel | (C'+A*B)'   | 30     | 18     | 48     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|FIR_Filter_Parallel | (C'+A*B)'   | 30     | 11     | 48     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|FIR_Filter_Parallel | (C'+A*B)'   | 30     | 18     | 48     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
+|FIR_Filter_Parallel | (C'+A*B)'   | 30     | 7      | 48     | -      | 43     | 0    | 0    | 0    | -    | -     | 0    | 1    | 
++--------------------+-------------+--------+--------+--------+--------+--------+------+------+------+------+-------+------+------+
+
+
+Report BlackBoxes: 
++-+--------------+----------+
+| |BlackBox name |Instances |
++-+--------------+----------+
++-+--------------+----------+
+
+Report Cell Usage: 
++------+--------+------+
+|      |Cell    |Count |
++------+--------+------+
+|1     |BUFG    |     1|
+|2     |DSP48E1 |    11|
+|3     |FDRE    |    43|
+|4     |IBUF    |    20|
+|5     |OBUF    |    43|
++------+--------+------+
+
+Report Instance Areas: 
++------+---------+-------+------+
+|      |Instance |Module |Cells |
++------+---------+-------+------+
+|1     |top      |       |   118|
++------+---------+-------+------+
+---------------------------------------------------------------------------------
+Finished Writing Synthesis Report : Time (s): cpu = 00:00:15 ; elapsed = 00:00:35 . Memory (MB): peak = 1211.055 ; gain = 711.230
+---------------------------------------------------------------------------------
+Synthesis finished with 0 errors, 0 critical warnings and 24 warnings.
+Synthesis Optimization Runtime : Time (s): cpu = 00:00:15 ; elapsed = 00:00:35 . Memory (MB): peak = 1211.055 ; gain = 711.230
+Synthesis Optimization Complete : Time (s): cpu = 00:00:15 ; elapsed = 00:00:35 . Memory (MB): peak = 1211.055 ; gain = 711.230
+INFO: [Project 1-571] Translating synthesized netlist
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00.002 . Memory (MB): peak = 1223.031 ; gain = 0.000
+INFO: [Netlist 29-17] Analyzing 11 Unisim elements for replacement
+INFO: [Netlist 29-28] Unisim Transformation completed in 0 CPU seconds
+INFO: [Project 1-570] Preparing netlist for logic optimization
+INFO: [Opt 31-138] Pushed 0 inverter(s) to 0 load pin(s).
+Netlist sorting complete. Time (s): cpu = 00:00:00 ; elapsed = 00:00:00 . Memory (MB): peak = 1329.129 ; gain = 0.000
+INFO: [Project 1-111] Unisim Transformation Summary:
+No Unisim elements were transformed.
+
+Synth Design complete | Checksum: 3bfec06e
+INFO: [Common 17-83] Releasing license: Synthesis
+14 Infos, 24 Warnings, 0 Critical Warnings and 0 Errors encountered.
+synth_design completed successfully
+synth_design: Time (s): cpu = 00:00:16 ; elapsed = 00:00:37 . Memory (MB): peak = 1329.129 ; gain = 854.180
+INFO: [Common 17-1381] The checkpoint 'C:/Users/ER250/OneDrive/Documents/ECE524_FPGA/Sandbox/FIR_Filter_Design/FIR_Filter_Design.runs/synth_1/FIR_Filter_Parallel.dcp' has been generated.
+INFO: [runtcl-4] Executing : report_utilization -file FIR_Filter_Parallel_utilization_synth.rpt -pb FIR_Filter_Parallel_utilization_synth.pb
+INFO: [Common 17-206] Exiting Vivado at Fri Mar 13 12:33:56 2026...

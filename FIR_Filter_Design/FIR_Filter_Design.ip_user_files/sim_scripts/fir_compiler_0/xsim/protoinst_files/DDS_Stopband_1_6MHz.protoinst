@@ -1,0 +1,9 @@
+{
+	"version": "1.0",
+	"modules": {
+		"DDS_Stopband_1_6MHz": {
+			"proto_instances": {
+			}
+		}
+	}
+}
